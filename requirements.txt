@@ -1,0 +1,34 @@
+# Core
+unsloth[kaggle-new]
+transformers==4.56.2
+trl==0.22.2
+peft>=0.13.0
+torch>=2.0.0
+
+# Evaluation
+sacrebleu
+bert-score
+evaluate
+
+# ML/Utils
+scikit-learn
+tqdm
+numpy
+pandas
+matplotlib
+seaborn
+
+# Arabic Support
+arabic-reshaper
+python-bidi
+
+# Few-shot Retrieval
+sentence-transformers
+faiss-cpu
+
+# Logging
+wandb
+
+# Quantization (optional - for export)
+# autoawq
+# gguf

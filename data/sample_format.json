@@ -1,0 +1,22 @@
+[
+  {
+    "input": "صباح الخير يا صحة",
+    "output": "Good morning, my health"
+  },
+  {
+    "input": "عامل ايه يا باشا",
+    "output": "What's up, boss"
+  },
+  {
+    "input": "فكك مني",
+    "output": "Leave me alone"
+  },
+  {
+    "input": "على راسي",
+    "output": "On my head"
+  },
+  {
+    "input": "My WiFi is down",
+    "output": "الواي فاي بتاعي واقع"
+  }
+]
