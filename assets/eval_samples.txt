@@ -1,0 +1,1208 @@
+Generating FINE-TUNED predictions ...
+======================================================================
+  BASELINE vs FINE-TUNED — 100 per direction (seed=26)
+======================================================================
+
+# ── ARABIC -> ENGLISH (ar-en) ──
+Original AR: المقارنة المستمرة مع زملاء الدفعة ممكن تولد رغبة قوية في المذاكرة وتحصيل درجات أعلى في الامتحانات.
+Baseline:     Continuous comparison with classmates can foster a strong desire to study and achieve higher grades in exams.
+Fine-Tuned:   Continuous comparison with classmates can generate a strong desire to study and achieve higher grades in exams.
+Reference:    Constant comparison with classmates can generate a strong desire to study and achieve higher grades in exams.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: قررت أقفل تليفوني يوم الإجازة وأفصل تماماً عن الشغل ومشاكله عشان أعيد شحن طاقتي.
+Baseline:     I decided to turn off my phone during the holiday and completely disconnect from work and its problems so I can recharge my energy.
+Fine-Tuned:   I decided to turn off my phone on the day off and disconnect completely from work and its problems to recharge my energy.
+Reference:    I decided to turn off my phone on my day off and completely disconnect from work and its problems to recharge my energy.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: مشاركة الأهالي في لجان حماية الجيران بتقوي الإحساس بالأمان في الشارع.
+Baseline:     The involvement of parents in neighbor protection committees strengthens the sense of security in the street.
+Fine-Tuned:   Parents' participation in neighborhood protection committees strengthens the feeling of safety in the street.
+Reference:    The participation of residents in neighborhood watch committees strengthens the sense of security in the street.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: السكراب مفيد لما تكون محتاج حل سريع ورخيص.
+Baseline:     The scrapp is helpful when you need a quick and cheap solution.
+Fine-Tuned:   The scrapyard is useful when you need a quick and cheap solution.
+Reference:    The scrapyard is useful when you need a quick, cheap fix.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: النبرة الهادية اللي بيتكلم بيها الضيف خلت المشاهدين يركزوا في الحجج والمنطق بتاعه.
+Baseline:     The calm tone the guest used made the audience focus on his arguments and logic.
+Fine-Tuned:   The calm tone with which the guest speaks made viewers focus on his arguments and logic.
+Reference:    The calm tone in which the guest was speaking made the viewers focus on his arguments and logic.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: قفلنا السيستم الجديد ورفعناه لايف، ودي لوحدها محتاجة خروجة محترمة ننسى فيها التعب.
+Baseline:     We locked down the new system and deployed it live, and that alone requires a proper break to forget the stress.
+Fine-Tuned:   We closed the new system and launched it live, and that alone deserves a decent outing to forget the fatigue.
+Reference:    We deployed the new system and went live, and that alone deserves a proper outing to forget the fatigue.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الفضول بيخليني أفتح الشباك وأشوف إيه الجديد فيه، بس بتضايق.
+Baseline:     Curiosity made me open the window and check what's new inside, but it's bothering me.
+Fine-Tuned:   Curiosity makes me open the window to see what's new in it, but I get annoyed.
+Reference:    Curiosity makes me open the window to see what's new in it, but I get annoyed.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: كنت فاكر الجراب المتين ده هيحمي الموبايل بس للاسف خذلني.
+Baseline:     I was thinking of this strong tape to protect my phone, but unfortunately it let me down.
+Fine-Tuned:   I thought this durable case would protect my phone, but unfortunately, it failed me.
+Reference:    I thought this heavy-duty case would protect the phone, but unfortunately, it let me down.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الفيتامينات دي طعمها وحش أوي، ومقدرش أبلعها خالص.
+Baseline:     Vitamins taste awful, and I can't actually eat them.
+Fine-Tuned:   These vitamins taste very bad, and I can't swallow them at all.
+Reference:    These vitamins taste really bad, and I can't swallow them at all.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: ورش دمياط الصغيرة بتنفذ نفس التصاميم المودرن بأسعار أقل من المحلات الكبيرة.
+Baseline:     The small Damietta workshop implements the same modern designs at lower prices than the big stores.
+Fine-Tuned:   Small Damietta workshops execute the same modern designs at lower prices than big shops.
+Reference:    Small Damietta workshops execute the same modern designs at lower prices than big stores.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو عايز فرص عمل أفضل، لازم تضيف كل المهارات اللي تعلمتها مؤخرًا.
+Baseline:     If you want a better job opportunity, you gotta add all the skills you've learned recently.
+Fine-Tuned:   If you want better job opportunities, you must add all the skills you've recently learned.
+Reference:    If you want better job opportunities, you must add all the skills you've learned recently.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: مشاركة الأب في غيار الحفاضات وتحضير الببرونة بالليل بيخفف كتير من الحمل النفسي والجسدي على الأم الجديدة.
+Baseline:     The father's involvement in changing diapers and preparing the baby's bath at night greatly reduces the mental and physical burden on the new mother.
+Fine-Tuned:   The father's participation in changing diapers and preparing the baby's bath at night relieves much of the psychological and physical burden on the new mother.
+Reference:    The father's participation in changing diapers and preparing the bottle at night significantly eases the mental and physical burden on the new mother.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو عايز تسافر الغردقة فجأة، ممكن تلاقي تذاكر أونلاين ولا لازم أروح المحطة بنفسي؟
+Baseline:     If you want to travel to Hurghada suddenly, can you find online tickets instead of going to the station myself?
+Fine-Tuned:   If you want to travel to Hurghada suddenly, can you find tickets online or do you have to go to the station yourself?
+Reference:    If you want to travel to Hurghada suddenly, can you find tickets online or do I have to go to the station myself?
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: كتابة الروايات كانت شغفي الأساسي، ودلوقتي بكتب محتوى إعلاني عشان أقدر أدفع الإيجار.
+Baseline:     Writing novels was my main passion, but currently I'm writing promotional content just to be able to pay my rent.
+Fine-Tuned:   Writing novels was my main passion, and now I write ad content to be able to pay the rent.
+Reference:    Writing novels was my main passion, and now I write advertising content so I can pay the rent.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: قعدت طول اليوم أقرأ في ملفات التسليم والتسلم عشان أفهم طبيعة المشاريع اللي هبقى مسؤول عنها.
+Baseline:     I spent the whole day reading delivery and receipt files in order to understand the nature of the projects I'll be responsible for.
+Fine-Tuned:   I spent the whole day reading handover files to understand the nature of the projects I will be responsible for.
+Reference:    I spent the whole day reading the handover files to understand the nature of the projects I will be responsible for.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أغلب محلات العصير في الصيف بتعتمد على قصب السكر الساقع عشان يرطب على الناس في الحر.
+Baseline:     Most juice shops in summer rely on poured sugar cane to hydrate people during the heat.
+Fine-Tuned:   Most juice shops in summer rely on cold sugar cane juice to refresh people in the heat.
+Reference:    Most juice shops in summer rely on cold sugarcane juice to cool people down in the heat.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: مبقتش أحب أطلب فلوس من البيت خالص من ساعة ما بدأت أشتغل وأنا طالب.
+Baseline:     I really love to ask for money from home, pure money, from the very first hour I started working and I was a student.
+Fine-Tuned:   I haven't asked for money from home at all since I started working and am a student.
+Reference:    I stopped liking to ask for money from home at all since I started working as a student.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: كنت خايف أتلخبط في مناسك العمرة، بس المطوفين واللوحات الإرشادية هناك مسهلة كل حاجة.
+Baseline:     I was afraid I'd get confused about the Umrah rituals, but the guides and signs there made everything easy.
+Fine-Tuned:   I was afraid of getting confused with the Umrah rituals, but the guides and signs there made everything easy.
+Reference:    I was afraid of getting confused during the Umrah rituals, but the guides and signs there made everything easy.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الرهبان في دير السريان بيحافظوا على المخطوطات الأثرية القديمة جوه مكتبة الدير التاريخية.
+Baseline:     The monks at the Syriac Monastery preserve the ancient historical manuscripts in the monastery's historical library.
+Fine-Tuned:   Monks in the Monastery of Saint George preserve ancient historical manuscripts inside the monastery's historical library.
+Reference:    Monks in the Syrian Monastery preserve ancient historical manuscripts inside the monastery's historic library.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الموضوع ده بيخليني أفكر في كل الفرص اللي بنفوتها في حياتنا.
+Baseline:     The topic makes me think about all the opportunities we have in our lives.
+Fine-Tuned:   This issue makes me think of all the opportunities we miss in our lives.
+Reference:    This issue makes me think of all the opportunities we miss in our lives.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: ملوخية بيتنا ليها طعم مميز وخاص محدش بيعرف يعمله زينا بالظبط أبداً.
+Baseline:     Our home-grown mulukhiya has a distinct and unique taste that no one else can ever replicate.
+Fine-Tuned:   Our family's molokhia has a distinctive and special taste that no one can ever replicate exactly like us.
+Reference:    Our family's molokhiya has a distinct and special taste that no one else can ever make exactly like us.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: مش عارف ليه القنوات بتغرقنا إعلانات بالطريقة دي، مفروض يحترموا المشاهد ووقت فراغه.
+Baseline:     I don't know why the channels are flooding us with ads in this way; they should respect the audience and their free time.
+Fine-Tuned:   I don't know why channels flood us with ads this way; they should respect the viewer and their free time.
+Reference:    I don't know why channels drown us in ads this way; they should respect the viewer and their free time.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: سفرية الساحل مع صحاب الشغل السنة دي غيرت فكرتي عنهم وخلتنا قريبين من بعض أكتر.
+Baseline:     The coastal tour with colleagues during the year changed my view of them and brought us closer together.
+Fine-Tuned:   The coastal trip with work friends this year changed my perception of them and made us closer to each other.
+Reference:    The trip to the North Coast with my work colleagues this year changed my opinion of them and brought us closer together.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: إحنا بعتنا إيميل رسمي للقسم المختص وهيتم التواصل معاك خلال أربع وعشرين ساعة لتسوية الموضوع.
+Baseline:     We sent a formal email to the relevant department, and they will contact you within 24 hours to resolve the matter.
+Fine-Tuned:   We sent an official email to the relevant department, and we will contact you within twenty-four hours to resolve the matter.
+Reference:    We sent an official email to the specialized department and you will be contacted within twenty-four hours to settle the matter.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الواحد محتاج يشتري لبس رسمي جديد عشان هيبة المنصب والاجتماعات اللي هحضرها مع الإدارة العليا.
+Baseline:     The person needs to buy new formal attire to maintain the dignity of the position and for the meetings they'll attend with senior management.
+Fine-Tuned:   One needs to buy new formal clothes for the prestige of the position and the meetings they will attend with senior management.
+Reference:    One needs to buy new formal clothes for the prestige of the position and the meetings I will attend with upper management.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: عزومة قهوة سريعة مع زميل قديم في الشغل ممكن تفتح لك سكة لفرصة تانية أحسن بكتير.
+Baseline:     Having a quick coffee with an old work colleague might open up a path to a better second opportunity.
+Fine-Tuned:   An invitation for a quick coffee with an old work colleague can open a path for a much better second chance.
+Reference:    A quick coffee invitation with a former colleague can open doors to a much better opportunity.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا كنت قلقان على الدهان، بس المكان طلع محترم.
+Baseline:     I was worried about the paint, but the place turned out respectable.
+Fine-Tuned:   I was worried about the paint, but the place turned out respectable.
+Reference:    I was worried about the paint, but the place turned out to be decent.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: NO 
+------------------
+Original AR: أمي شايفة إن صالة الفرح دي مش مناسبة، وأنا شايفها كويسة.
+Baseline:     My mom thinks that the happiness room isn't suitable, but I think it's great.
+Fine-Tuned:   My mom thinks this wedding hall isn't suitable, and I think it's fine.
+Reference:    My mom thinks this wedding hall isn't suitable, but I think it's fine.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: التنورة والفقرات الشعبية اللي بيقدموها بتعجب السياح الأجانب جداً وبيتفاعلوا معاها بحماس.
+Baseline:     The sarongs and the folk crafts they offer please foreign tourists a lot and they interact with them enthusiastically.
+Fine-Tuned:   The Tanoura and folk segments they present please foreign tourists very much, and they interact with them enthusiastically.
+Reference:    The Tanoura and the folklore shows they present please foreign tourists a lot, and they interact with them enthusiastically.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: القرار ده هيغير حياتي كلها، لازم أكون متأكدة منه.
+Baseline:     This decision is changing my entire life, I have to be sure about it.
+Fine-Tuned:   This decision will change my entire life, I must be sure of it.
+Reference:    This decision will change my entire life, I must be very confident in it.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: تجميعة الـ PC محتاجة كابلات جديدة عشان تنظيم السلوك جوة الكيسة يكون نضيف والتهوية تتحسن.
+Baseline:     The PC assembly needs new cables so that the behavior inside the case can be managed and the cooling will improve.
+Fine-Tuned:   The PC collection needs new cables to organize the behavior inside the case so it's clean and ventilation improves.
+Reference:    The PC build needs new cables so the cable management inside the case is clean and airflow improves.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو سمحت، هي العيادات الطبية جوة وحدة المرور بتفتح الساعة كام عشان كشف الرخص؟
+Baseline:     If you allow me, what time do the medical clinics open in the traffic unit for issuing licenses?
+Fine-Tuned:   Excuse me, what time do the medical clinics inside the traffic unit open for license inspections?
+Reference:    Excuse me, what time do the medical clinics inside the traffic unit open for the license exam?
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الحمد لله إنها بدأت تفهم شوية، دي أنقذتني من صداع كبير.
+Baseline:     Praise be to God, she's starting to understand a bit; that saved me from a severe headache.
+Fine-Tuned:   Thank God she started understanding a bit, that saved me from a big headache.
+Reference:    Thank God she started to understand a little; that saved me from a big headache.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: سرعة التدخل مهمة جداً خصوصاً لما يكون الحيوان في حالة حرجة.
+Baseline:     Speed of intervention is very important, especially when the animal is in a critical condition.
+Fine-Tuned:   Speed of intervention is very important, especially when the animal is in a critical condition.
+Reference:    Quick intervention is very important, especially when the animal is in a critical condition.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: NO 
+------------------
+Original AR: دراسة حالات الفصل بتعلمنا كتير عن التواصل الفعال في الأزمات.
+Baseline:     Case studies of crisis management teach us a lot about effective communication during crises.
+Fine-Tuned:   Studying separation cases teaches us a lot about effective communication in crises.
+Reference:    Studying termination cases teaches us a lot about effective communication during crises.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: السلايدات لازم تكون واضحة وجذابة ومفيهاش كلام كتير عشان محدش يزهق.
+Baseline:     The slides have to be clear and engaging and not full of too much text, so nobody gets confused.
+Fine-Tuned:   The slides must be clear, engaging, and not have too much text so no one gets bored.
+Reference:    The slides must be clear and appealing without too much text, so no one gets bored.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: في جمعيات بتركز على تدريب وتمكين الشباب والسيدات في المجتمعات المحلية.
+Baseline:     In associations focusing on training and empowering youth and women in local communities.
+Fine-Tuned:   There are associations that focus on training and empowering young people and women in local communities.
+Reference:    Some organizations focus on training and empowering youth and women in local communities.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: كتابة المشاعر والذكريات القديمة في كشكول بتخفف التقل اللي في الصدر.
+Baseline:     Writing down emotions and old memories in Kuskul to ease the pain in the chest.
+Fine-Tuned:   Writing emotions and old memories in a notebook relieves the heaviness in the chest.
+Reference:    Writing down feelings and old memories in a notebook eases the heaviness in the chest.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: ريحة حبر الجرنان الجديد بتفكرني بزمن فات لما كنا بنستنى بياع السرحة تحت البيت.
+Baseline:     The new smell of Jaran's ink makes me think of the past time when we used to play under the house.
+Fine-Tuned:   The smell of new printer ink reminds me of the past when we used to wait for the street vendor under the house.
+Reference:    The smell of ink from a fresh newspaper reminds me of a bygone era when we used to wait for the street vendor downstairs.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: مغص الرضيع والانتفاخات بتقل لما تكرعي البيبي نص الرضعة وفي أخرها برضه.
+Baseline:     The baby's colic and bloating decrease when you feed the baby half the amount of milk, and especially at the end of the feeding.
+Fine-Tuned:   Infant colic and bloating decrease when you hold the baby upright during feeding and at the end of it too.
+Reference:    Infant colic and bloating decrease when you burp the baby midway through the feed and also at the end.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: فكرة إنك تسيب أثر طيب في حياة شخص واحد بتديك شعور ملوش مثيل.
+Baseline:     The idea is that you leave a positive impact on one person's life, and that gives you a feeling of satisfaction.
+Fine-Tuned:   The idea of leaving a good impact on someone's life gives you an unmatched feeling.
+Reference:    The idea of leaving a good impact on just one person's life gives you an unparalleled feeling.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: سمعت إن الوصلات الرديئة ممكن تعمل مشاكل وحرايق لو متحملتش.
+Baseline:     I heard that poor connections could cause problems and even fires if not addressed.
+Fine-Tuned:   I heard that poor extension cords can cause problems and even fires if not handled properly.
+Reference:    I heard that poor quality extension cords can cause problems and fires if overloaded.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: العيب إن مفيش استقرار في مكان واحد وده ممكن يتعب بعض الناس نفسياً أو يخليهم قلقانين.
+Baseline:     The problem is that there's no stability in one place, and that might cause some people psychological stress or anxiety.
+Fine-Tuned:   The downside is there's no stability in one place, which can mentally exhaust some people or make them anxious.
+Reference:    The drawback is the lack of stability in one place, which can be mentally exhausting or make some people anxious.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا بجد ندمان إني جيت العزومة دي، كان زماني دلوقتي قاعد في البيت مرتاح.
+Baseline:     I really regret that I took this vow; back then, I was staying at home comfortably.
+Fine-Tuned:   I truly regret coming to this gathering; I would have been better off staying home comfortably.
+Reference:    I genuinely regret coming to this dinner party, I would have been comfortable at home now.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الشباب دلوقتي مبقاش عندها طول بال تسمع مقدمات موسيقية طويلة وبقوا بيفضلوا ريتم البوب السريع.
+Baseline:     Today's youth don't have patience for long intro music; they prefer fast pop beats.
+Fine-Tuned:   Young people nowadays no longer have the patience to listen to long musical introductions; they prefer the fast pop rhythm.
+Reference:    Young people nowadays don't have the patience to listen to long musical intros and prefer the fast tempo of pop.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الشوارع بتبقى هادية جداً الصبح في أول يوم العيد الصغير.
+Baseline:     The streets remain very crowded in the morning of the first day of the small holiday.
+Fine-Tuned:   The streets are very quiet in the morning on the first day of Eid al-Fitr.
+Reference:    The streets are very quiet in the morning on the first day of Eid al-Fitr.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: حسيت برعب لما لقيت العدد بيزيد فجأة ودخلنا في ألف مشاهد.
+Baseline:     I felt scared when I saw the number suddenly increase and we ended up in a thousand scenes.
+Fine-Tuned:   I felt scared when I saw the count suddenly increasing and we entered a thousand scenes.
+Reference:    I felt terrified when I saw the viewer count suddenly jump to a thousand.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو هتشري كمية كبيرة للبيت لازم تتأكد من تاريخ الصلاحية وطريقة الحفظ الصح.
+Baseline:     If you're buying a large quantity for the house, you must make sure to check the expiration date and the proper storage method.
+Fine-Tuned:   If you're buying a large quantity for the house, you must ensure the expiration date and correct storage method.
+Reference:    If you are going to buy a large quantity for the house, you must check the expiration date and the correct storage method.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: شغلت خاصية عزل الصوت في البرنامج عشان دوشة العربيات اللي في الشارع متطلعش في المايك.
+Baseline:     The sound isolation feature in the program was used so that the Arabic voices from the street wouldn't be picked up by the microphone.
+Fine-Tuned:   I turned on the noise isolation feature in the program so the street car noise wouldn't come through the microphone.
+Reference:    I turned on the noise cancellation feature in the software so the street traffic noise wouldn't get picked up by the mic.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا بضيع بين صوت المولد ومشاكل الصيانة بتاعته.
+Baseline:     I'm stuck between the sound of the generator and the maintenance issues of his.
+Fine-Tuned:   I waste my time between the generator's sound and its maintenance problems.
+Reference:    I'm stuck choosing between the generator's noise and its maintenance problems.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا سألت على خبرتها في التنضيف والكي وترتيب البيت.
+Baseline:     I asked her about her experience in cooking, cleaning, and organizing the house.
+Fine-Tuned:   I asked about her experience in cleaning, ironing, and organizing the house.
+Reference:    I asked about her experience with cleaning, ironing, and organizing the house.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: عملت إعادة ضبط مصنع للجهاز بس محتاج أكتب اليوزر نيم والباسورد بتوع الخدمة تاني.
+Baseline:     I did a reconfiguration of the device's factory settings, but I needed to write the username and password for the service again.
+Fine-Tuned:   I reset the device factory settings, but I need to write the service username and password again.
+Reference:    I did a factory reset on the device but I need to type the service username and password again.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الموزعين اللي اشتغلوا مع الهضبة المرة دي عملوا شغل عالي في المزيكا الإليكترونيك.
+Baseline:     The distributors who worked with the previous wave have done excellent work in electronic music.
+Fine-Tuned:   The producers who worked with this sour melody did high work in electronic music.
+Reference:    The producers who worked with El Hadaba this time did an amazing job with the electronic music.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: قولي بس إمتى تكون فاضي عشان أعدي عليك في أي وقت.
+Baseline:     Just tell me when you're free so I can meet you at any time.
+Fine-Tuned:   Tell me when you're free so I can drop by at any time.
+Reference:    Just tell me when you're free so I can stop by any time.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: سفاري البيتش باجي في صحراء دهب وقت الغروب بتديك إحساس بالمغامرة وسط الجبال الملونة.
+Baseline:     Sunset at the Desert of Dakhil gives you a feeling of adventure amidst the colorful mountains.
+Fine-Tuned:   Paddleboarding in the Dakhla desert at sunset gives you a feeling of adventure among the colored mountains.
+Reference:    Quad biking safari in the Dahab desert at sunset gives you a sense of adventure amidst the colorful mountains.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الهدوم مبتنشفش كويس وبتحس إنها مبلولة طول الوقت.
+Baseline:     The haddom is well-protected and it's good because it's been soaked for a long time.
+Fine-Tuned:   The clothes don't dry well and you feel like they're wet all the time.
+Reference:    Clothes don't dry properly, and you always feel like they're damp.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: حبيت جداً إنهم اختاروا وجوه جديدة بدل النجوم المستهلكين في كل الأعمال.
+Baseline:     I really wanted them to choose new faces instead of overused celebrities in all the projects.
+Fine-Tuned:   I really liked that they chose new faces instead of overused stars in all productions.
+Reference:    I really loved that they cast new faces instead of the stars who are overused in every work.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: بصراحة، حسيت إنه بيستغلني عشان أنا مش فاهم في العربيات.
+Baseline:     Honestly, I felt like he's exploiting me because I don't understand Arabic.
+Fine-Tuned:   Honestly, I felt like he was taking advantage of me because I don't understand cars.
+Reference:    Honestly, I felt like he was taking advantage of me because I don't know much about cars.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: في الورشة، الأدوات الأساسية لتحضير الطين هي الكفوف والمياه ومفردة الطين.
+Baseline:     In the workshop, the basic tools for preparing clay are gloves, water, and a clay slab.
+Fine-Tuned:   In the workshop, the essential tools for preparing clay are hands, water, and a clay rolling pin.
+Reference:    In the workshop, the basic tools for preparing clay are gloves, water, and the clay spreader.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: حجزت ماتش كورة مع الشلة يوم الجمعة عشان نطلع كبت الضغط اللي عشناه قبل امتحان الرياضة الصعبة دي.
+Baseline:     I booked a match with the group on Friday so we could relieve the pressure we've been under before the tough sports exam.
+Fine-Tuned:   I booked a football match with the crew on Friday to release the pressure we lived through before this difficult math exam.
+Reference:    I booked a football match with the guys on Friday to release the stress we lived before this difficult math exam.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: توصيل الشاشة الجديدة بالإنترنت وتنزيل التطبيقات كان أسهل مما تخيلت.
+Baseline:     Connecting the new screen to the internet and downloading apps was easier than I expected.
+Fine-Tuned:   Connecting the new TV to the internet and downloading apps was easier than I imagined.
+Reference:    Connecting the new TV to the internet and downloading apps was easier than I imagined.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: فيديوهات بجودة عالية هي السبب الأساسي في إن الموبايل يتملي بسرعة.
+Baseline:     High-quality videos are the main reason why mobile phones can load quickly.
+Fine-Tuned:   High-quality videos are the main reason why the phone fills up quickly.
+Reference:    High-quality videos are the main reason the phone fills up quickly.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: خسارة موجعة بصراحة، كنا متوقعين أداء أفضل بكتير من اللي شفناه ده.
+Baseline:     A severe loss. We expected a much better performance than what we saw.
+Fine-Tuned:   It's a painful loss, honestly; we expected much better performance than what we saw.
+Reference:    Honestly, it's a painful loss, we were expecting a much better performance than what we saw.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: تجديد البطاقة مبكراً بيضمنلك إنك مفيش حاجة هتعطلك فجأة.
+Baseline:     Renewing your card in advance ensures you won't face any issues suddenly.
+Fine-Tuned:   Renewing the card early ensures you won't be suddenly hindered by anything.
+Reference:    Renewing your ID early ensures that nothing will suddenly hold you up.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: جربت كحك بالسمنة البلدي من مخبز صغير في منطقتنا وطلع طعمه خطير ورخيص.
+Baseline:     I tried a local fried bread from a small bakery in our area, and it tasted strong and cheap.
+Fine-Tuned:   I tried traditional ghee kahk from a small bakery in our area, and it tasted amazing and cheap.
+Reference:    I tried Kahk made with ghee from a small bakery in our neighborhood and it tasted amazing and was cheap.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الماكينات الذكية الجديدة بقت تسهل تغيير الفلوس من غير طوابير البنك.
+Baseline:     The new smart machines make it easy to change money without queuing at the bank.
+Fine-Tuned:   The new smart machines have made it easier to exchange money without bank queues.
+Reference:    The new smart machines have made exchanging money easier without bank queues.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: السوق ده دايماً زحمة جداً وصوته عالي، بس ده جزء من سحره اللي بيشد الناس.
+Baseline:     The market is always very crowded and noisy, but that's part of its magic that draws people in.
+Fine-Tuned:   This market is always very crowded and noisy, but that's part of its charm that attracts people.
+Reference:    This market is always very crowded and loud, but that's part of its charm that attracts people.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الشركات بدأت تبعتلي إيميلات عشان أعملهم إعلانات لمنتجاتهم في المقاطع بتاعتي.
+Baseline:     Companies started sending me emails so I could create advertisements for their products in my segments.
+Fine-Tuned:   Companies started sending me emails to promote their products in my segments.
+Reference:    Companies started sending me emails to advertise their products in my clips.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: اتعرض عليا عرض وظيفي بس المرتب الأساسي قليل مقارنة بالعمولات والمكافآت السنوية اللي كاتبينها.
+Baseline:     I received a job offer, but the base salary is quite low compared to the annual bonuses and commissions they mentioned.
+Fine-Tuned:   I received a job offer, but the base salary is low compared to the commissions and annual bonuses they wrote.
+Reference:    I received a job offer, but the basic salary is low compared to the commissions and annual bonuses they listed.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: قررت أشيل جزء من الفلوس على جنب للطوارئ أول ما أمسكها في إيدي.
+Baseline:     Aishel decided to set aside part of the money beside her for emergencies as soon as she got it in her hands.
+Fine-Tuned:   I decided to set aside part of the money for emergencies as soon as I hold it in my hand.
+Reference:    I decided to set aside a portion of the money for emergencies as soon as I get it in my hand.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: بقسم المهام الكبيرة لخطوات صغيرة أسهل في التنفيذ عشان محبطش من أول الطريق.
+Baseline:     By breaking down big tasks into small steps, it's easier to implement and less frustrating from the start.
+Fine-Tuned:   I divide big tasks into small, easier-to-execute steps so I don't get discouraged from the start.
+Reference:    I break down big tasks into smaller, easier-to-execute steps so I don't get frustrated right at the beginning.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو غيرت ميعاد السفر قبلها بـ 48 ساعة، المحطة بتخصم نسبة بسيطة جداً كرسوم تعديل على التذكرة.
+Baseline:     If you change your travel date by more than 48 hours, the station will charge you a very small fee as a ticket modification charge.
+Fine-Tuned:   If you change the travel date 48 hours before, the station deducts a very small percentage as a modification fee on the ticket.
+Reference:    If you change your travel date 48 hours in advance, the station deducts a very small percentage as a ticket modification fee.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا عايز أعرف آخر أسعار الموبايلات في السراج مول دلوقتي.
+Baseline:     I want to know the latest phone prices at Salaj Mall right now.
+Fine-Tuned:   I want to know the latest smartphone prices at El Serag Mall now.
+Reference:    I want to know the latest smartphone prices at El Serag Mall right now.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لما حد قريب منك بيمر بأزمة نفسية، أهم حاجة إنك تسمعه وتدعمه.
+Baseline:     When something bad happens close to you and he's going through a mental crisis, the most important thing is that you listen to him and support him.
+Fine-Tuned:   When someone close to you goes through a psychological crisis, the most important thing is to listen to them and support them.
+Reference:    When someone close to you is going through a mental crisis, the most important thing is to listen and support them.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: بفكر في السخان الغاز عشان أوفر في فاتورة الكهربا اللي بتيجي غالية.
+Baseline:     Thinking about a gas water heater to save on the expensive electricity bill.
+Fine-Tuned:   I'm thinking of a gas water heater to save on the electricity bill, which is expensive.
+Reference:    I'm thinking about a gas heater to save on the electricity bill, which comes expensive.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو دوستي على شعرك، جمال شعرك هيتاخد منك.
+Baseline:     If your friend cuts your hair, your hair's beauty will be taken from you.
+Fine-Tuned:   If you dye your hair, the beauty of your hair will be taken from you.
+Reference:    If you step on your hair, the beauty of your hair will be taken from you.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: كل دي مشاكل عشان الشركات بقت بتحاول تعمل كل حاجة لوحدها.
+Baseline:     All of this is a problem because companies are trying to do everything on their own.
+Fine-Tuned:   All these problems because companies are trying to do everything by themselves.
+Reference:    All these problems because companies are trying to do everything by themselves.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: دوق القطايف دي، عليها قشطة بلدي وعسل أبيض طبيعي طعمها خطير.
+Baseline:     This is the cat's tail, it has local honey and natural white honey, its taste is strong.
+Fine-Tuned:   Dough this Qatayef; it has local cream and natural white honey, its taste is amazing.
+Reference:    Taste this qatayef; it has local double cream and natural white honey, it's incredibly delicious.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: خايف متطلبات أهلها المادية تكون فوق طاقتي ونفشل في الاتفاق من البداية.
+Baseline:     I'm afraid their material requirements would be beyond my means, and we'd fail to agree from the start.
+Fine-Tuned:   I'm afraid her family's financial requirements might be beyond my capacity, and we fail to agree from the start.
+Reference:    I am afraid her family's financial demands will be beyond my capacity and we will fail to agree from the start.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: اشتراك العيلة بيوفر كتير وبنقدر نفتح كذا شاشة في نفس الوقت بدون مشاكل.
+Baseline:     The family sharing saves a lot and allows us to open many screens at the same time without any problems.
+Fine-Tuned:   Family subscription saves a lot, and we can open several screens at the same time without problems.
+Reference:    The family subscription saves a lot of money, and we can open multiple screens at the same time without issues.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: تقديم القهوة السادة في بعض قرى الجنوب بيبقى إشارة لبداية الكلام في الأصول والمواضيع المهمة.
+Baseline:     Serving coffee to the ladies in some southern villages remains a sign of the beginning of conversation on fundamental issues and core topics.
+Fine-Tuned:   Serving plain coffee in some southern villages is a sign of starting the talk in proper manners and important topics.
+Reference:    Serving plain Arabic coffee in some southern villages is a signal to start discussing customs and important matters.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: اتأخرت على ميعاد الإنترفيو بسبب اللخبطة اللي حصلتلي في مواصلات الصبح.
+Baseline:     I was late for my interview due to the traffic problem I had in the morning commute.
+Fine-Tuned:   I was late for the interview because of the confusion I got into with morning transportation.
+Reference:    I was late for my interview appointment because of the mix-up that happened to me with morning transportation.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: ألبس الفستان ده ولا شكله هيبقى وحش لما يعرق؟ محتارة.
+Baseline:     Wear this dress or not? It'll look terrible when it sweats. I'm hesitant.
+Fine-Tuned:   Should I wear this dress or will it look bad when it gets sweaty? I'm confused.
+Reference:    Should I wear this dress or will it look bad when it gets sweaty? I'm confused.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: أول ما بصحى من النوم لازم أمسك الموبايل كأني خايف يفوتني حاجة.
+Baseline:     As soon as I wake up from sleep, I have to grab my phone as if I'm afraid I'll miss something.
+Fine-Tuned:   As soon as I wake up, I have to hold my phone as if I'm afraid I'll miss something.
+Reference:    As soon as I wake up, I must grab my phone as if I'm afraid of missing out on something.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا بجد مش عايز أبقى بتكلم في المواضيع دي مع أي حد.
+Baseline:     I'm really not interested in talking about these topics with anyone.
+Fine-Tuned:   I really don't want to be talking about topics like this with anyone.
+Reference:    I really don't want to be talking about these topics with anyone.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: شيلت مع بابا علب الحلاوة والفاكهة وإحنا طالعين لبيت تيتة بعد الصلاة.
+Baseline:     She took the sweet and fruits with Papa, and we were going to Tita's house after prayer.
+Fine-Tuned:   I took the sweet and fruit containers with Dad while we were going to Grandma's house after the prayer.
+Reference:    I carried the boxes of sweets and fruits with my dad while we were going up to grandma's house after the prayer.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: خايفة من العدوى وبفكر أرجع في كلامي رغم إنهم معقمين كل الأدوات قدامي.
+Baseline:     I'm afraid of infection, and I'm thinking of retracting what I said even though they have disinfected all my tools.
+Fine-Tuned:   I'm afraid of infection and thinking of backing out despite them sterilizing all tools in front of me.
+Reference:    I am afraid of infection and thinking of backing out, even though they sterilized all the tools in front of me.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أنا مقدرة إنك لسه متضايق، ومستعدة أستناك لحد ما تكون جاهز نتكلم وتصفي نيتك من ناحيتي.
+Baseline:     I'm fine, you've been stressed, and I'm ready to talk to you until you're ready to talk and settle my issues with you.
+Fine-Tuned:   I know you are still upset, and I am ready to wait for you until you are ready to talk and clear your intentions from my side.
+Reference:    I appreciate that you are still upset, and I am ready to wait for you until you are ready to talk and clear your mind toward me.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: بشيل شوية من تقلية التوم والكزبرة أحطهم على وش طبق الرز بالملوخية قبل الأكل مباشرة.
+Baseline:     Put a little of the tomato and parsley on a plate of rice with melon before eating.
+Fine-Tuned:   I put some minced garlic and coriander on top of the rice and molokhia dish right before eating.
+Reference:    I save some of the garlic and coriander garlic-sauté to put on top of the rice and molokhia plate right before eating.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: أفلام الأكشن والإثارة المصرية اتطورت جدًا بفضل الاستعانة بمصممي معارك ومعدات تصوير حديثة.
+Baseline:     Egyptian action and thriller films have greatly improved thanks to employing modern fight designers and filming equipment.
+Fine-Tuned:   Egyptian action and thriller movies have developed greatly thanks to the use of modern battle and filming equipment designers.
+Reference:    Egyptian action and suspense movies have developed greatly thanks to hiring battle designers and modern filming equipment.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الشركات اللي بتقدم حضانات للأطفال جوه مقر العمل بتساعد الأمهات يركزوا وينتجوا أكتر.
+Baseline:     Companies that offer child care at the workplace help mothers focus and produce more.
+Fine-Tuned:   Companies that provide daycare for children inside the workplace help mothers focus and produce more.
+Reference:    Companies that offer on-site nurseries help mothers focus and produce more.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: لو الدخل مش ثابت ومضمون، ممكن تبقى تجربة صعبة جداً وممكن متكملش معاك أصلاً.
+Baseline:     If the income isn't stable and reliable, the experience might be extremely tough and you might not even be able to make it together.
+Fine-Tuned:   If the income is not stable and guaranteed, it might be a very difficult experience, and you might not even finish with it.
+Reference:    If the income isn't stable and guaranteed, it can be a very difficult experience and might not work out for you at all.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الإعلانات المُمولة على فيسبوك بقت غالية جدًا ومبقتش تجيب نفس النتيجة بتاعة زمان.
+Baseline:     The sponsored ads on Facebook have become extremely expensive, and they still give the same results as before.
+Fine-Tuned:   Sponsored ads on Facebook have become very expensive and no longer yield the same results as before.
+Reference:    Sponsored ads on Facebook have become very expensive and no longer yield the same results as before.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original AR: لما بقرأ عن المسافات الضوئية بيننا وبين النجوم، بحس بمدى صغر حجمنا في الكون الواسع ده.
+Baseline:     When we read about the light distances between us and the stars, we realize how tiny our planet is in the vast universe.
+Fine-Tuned:   When I read about the light distances between us and the stars, I feel how small our size is in this vast universe.
+Reference:    When I read about the light-year distances between us and the stars, I feel how small our size is in this vast universe.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: شطب المهام اللي خلصت من الأجندة بيديني إحساس رهيب بالإنجاز وبيشجعني أكمل باقي اليوم بنشاط.
+Baseline:     Crossing off the tasks I've completed from my to-do list gives me an incredible sense of achievement and motivates me to actively finish the rest of today.
+Fine-Tuned:   Crossing off completed tasks from the agenda gives me a tremendous sense of accomplishment and encourages me to finish the rest of the day with energy.
+Reference:    Crossing off completed tasks from the agenda gives me a great sense of accomplishment and encourages me to activey finish the rest of the day.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: توارث الألقاب في العائلات بيخلي الحفيد يشيل لقب عمه المتوفي كنوع من التكريم والوفاء.
+Baseline:     Family titles are inherited, so a nephew will give the title of his deceased uncle as a form of honor and respect.
+Fine-Tuned:   Inheriting titles in families allows the grandchild to bear their deceased uncle's title as a form of honoring and loyalty.
+Reference:    The inheritance of titles in families makes the grandson carry the nickname of his deceased uncle as a form of honor and loyalty.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: تابعت خناقة التريند من بعيد لبعيد عشان عارف إن النقاش هناك ملوش لازمة.
+Baseline:     I kept watching that trend from afar, just to know that the debate there isn't necessary.
+Fine-Tuned:   I followed the trend fight from afar because I know that the discussion there is useless.
+Reference:    I followed the trending fight from afar because I know debating there is pointless.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: جربت أعمل كيكة الليمون والنعناع وطلعت منعشة جداً ومناسبة للحر.
+Baseline:     I tried making a lemon and mint cake, and it came out very refreshing and perfect for hot weather.
+Fine-Tuned:   I tried making a lemon and mint cake, and it turned out very refreshing and suitable for the heat.
+Reference:    I tried making a lemon mint cake and it turned out very refreshing and suitable for the hot weather.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: الشباب عاملين حلقة في وسط القاعة وبيجروا ورا بعض مع أغاني المهرجانات السريعة.
+Baseline:     The youth are dancing in the middle of the hall, dancing to the beats of fast festival songs.
+Fine-Tuned:   The youth are doing a circle in the middle of the hall, running after each other with the fast mahraganat songs.
+Reference:    The young men are forming a circle in the middle of the hall, running around each other to fast-paced Mahraganat songs.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original AR: نوع البن وحمسته هما الأساس في نجاح الفنجان وخصوصاً درجة الطحن الناعمة.
+Baseline:     The type of bean and its roast are the basics for a successful cup, especially the fine grind.
+Fine-Tuned:   The type of coffee and its roast are fundamental to the success of the cup, especially the fine grind size.
+Reference:    The type of coffee beans and their roast are the foundation of a successful cup, especially the fine grind degree.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+
+# ── ENGLISH -> ARABIC (en-ar) ──
+Original EN: Constant comparison with classmates can generate a strong desire to study and achieve higher grades in exams.
+Baseline:     المقارنة الدائمة مع الزملاء يمكن أن تولد رغبة قوية في الدراسة وتحقيق درجات أعلى في الامتحانات.
+Fine-Tuned:   المقارنة المستمرة مع زمايلك ممكن تولد رغبة قوية في المذاكرة والتحصيل لأعلى درجات في الامتحانات.
+Reference:    المقارنة المستمرة مع زملاء الدفعة ممكن تولد رغبة قوية في المذاكرة وتحصيل درجات أعلى في الامتحانات.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I decided to turn off my phone on my day off and completely disconnect from work and its problems to recharge my energy.
+Baseline:     قررت أن أطفئ جوالى في يومي الراحة وانفصل تمامًا عن العمل ومشاكله لشحن طاقتي.
+Fine-Tuned:   قررت أقفل الموبايل في يوم إجازتي وأفصل تماماً عن الشغل ومشاكله عشان أشحن طاقتي.
+Reference:    قررت أقفل تليفوني يوم الإجازة وأفصل تماماً عن الشغل ومشاكله عشان أعيد شحن طاقتي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The participation of residents in neighborhood watch committees strengthens the sense of security in the street.
+Baseline:     الانخراط في لجنة مراقبة الحي يعزز الشعور بالأمن في الشارع.
+Fine-Tuned:   مشاركة السكان في لجان حماية الحي بتقوي إحساس الأمان في الشارع.
+Reference:    مشاركة الأهالي في لجان حماية الجيران بتقوي الإحساس بالأمان في الشارع.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The scrapyard is useful when you need a quick, cheap fix.
+Baseline:     النفايات مفيدة لما تحتاجه من حل سريع ورخيص.
+Fine-Tuned:   السكراب بيبقى مفيد لما تحتاج حل سريع ورخيص.
+Reference:    السكراب مفيد لما تكون محتاج حل سريع ورخيص.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The calm tone in which the guest was speaking made the viewers focus on his arguments and logic.
+Baseline:     الصوت المريح اللي كان يتكلم به الضيف جعل المشاهدين يركزوا على أدواته وطريقة تفكيره.
+Fine-Tuned:   النبرة الهادية اللي كان بيتكلم فيها الضيف خلت المشاهدين يركزوا في كلامه وطريقة تفكيره.
+Reference:    النبرة الهادية اللي بيتكلم بيها الضيف خلت المشاهدين يركزوا في الحجج والمنطق بتاعه.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: We deployed the new system and went live, and that alone deserves a proper outing to forget the fatigue.
+Baseline:     أطلقنا النظام الجديد ودخلنا في الخدمة، وحدها تبرر تجربة جيدة لتفادي التعب.
+Fine-Tuned:   عملنا نشر النظام الجديد ودخلنا في التشغيل وده لوحده يستاهل خروجة مظبوطة ننسى التعب.
+Reference:    قفلنا السيستم الجديد ورفعناه لايف، ودي لوحدها محتاجة خروجة محترمة ننسى فيها التعب.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Curiosity makes me open the window to see what's new in it, but I get annoyed.
+Baseline:     الجواهر تجعلني أفتح النافذة وأرى ما الجديد فيها، ولكن يضحكني.
+Fine-Tuned:   الفضول بيخليني أفتح الشباك وأشوف إيه الجديد فيه، بس بتضايق.
+Reference:    الفضول بيخليني أفتح الشباك وأشوف إيه الجديد فيه، بس بتضايق.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original EN: I thought this heavy-duty case would protect the phone, but unfortunately, it let me down.
+Baseline:     أعتقد أن هذه الحالة المقاومة ستُحمي الهاتف، لكن للأسف، لم تُحمِّي.
+Fine-Tuned:   كنت فاكر إن الكيس الثقيل ده هيحمي الموبايل بس للاسف خذلني.
+Reference:    كنت فاكر الجراب المتين ده هيحمي الموبايل بس للاسف خذلني.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: These vitamins taste really bad, and I can't swallow them at all.
+Baseline:     هالفيتامينات تذوقها مهروسة، ولا أقدر أشربها أبداً.
+Fine-Tuned:   الفيتامينات دي طعمها وحش أوي، ومش عارف أبلعها خالص.
+Reference:    الفيتامينات دي طعمها وحش أوي، ومقدرش أبلعها خالص.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Small Damietta workshops execute the same modern designs at lower prices than big stores.
+Baseline:     الورش الصغيرة في دمياط تنتج نفس التصميمات الحديثة بأسعار أدنى من المتاجر الكبيرة.
+Fine-Tuned:   ورش الدمياطي الصغيرة بتنفذ نفس التصاميم المودرن بأسعار أقل من المحلات الكبيرة.
+Reference:    ورش دمياط الصغيرة بتنفذ نفس التصاميم المودرن بأسعار أقل من المحلات الكبيرة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If you want better job opportunities, you must add all the skills you've learned recently.
+Baseline:     إذا كنت تبغى فرص عمل أفضل، فعليك إضافة كل المهارات اللي تعلمتها حديثاً.
+Fine-Tuned:   لو عايز فرص شغل أحسن، لازم تضيف كل المهارات اللي اتعلمتها مؤخراً.
+Reference:    لو عايز فرص عمل أفضل، لازم تضيف كل المهارات اللي تعلمتها مؤخرًا.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The father's participation in changing diapers and preparing the bottle at night significantly eases the mental and physical burden on the new mother.
+Baseline:     الانخراط الأب في تغيير الورق وتحضير الكوب في الليل يخفف بشكل كبير من الضغط العقلي والجسدي على الأم الجديدة.
+Fine-Tuned:   مشاركة الأب في تغيير الحفاضات وتجهيز الألواح بليل بيخفف كتير من العبء الذهني والبدني على الأم الجديدة.
+Reference:    مشاركة الأب في غيار الحفاضات وتحضير الببرونة بالليل بيخفف كتير من الحمل النفسي والجسدي على الأم الجديدة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If you want to travel to Hurghada suddenly, can you find tickets online or do I have to go to the station myself?
+Baseline:     إذا كنت تقدر تروح لـ هورغادا فجأة، هل تقدر تجد تيكات على الإنترنت أم أنك تروح بنفسك للمحطة؟
+Fine-Tuned:   لو عايز تسافر الغردقة فجأة، ممكن تلاقي تذاكر أونلاين ولا لازم تروح المحطة بنفسك؟
+Reference:    لو عايز تسافر الغردقة فجأة، ممكن تلاقي تذاكر أونلاين ولا لازم أروح المحطة بنفسي؟
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Writing novels was my main passion, and now I write advertising content so I can pay the rent.
+Baseline:     الكتابة كانت مهنتي الأساسية، والآن أكتب محتوى إعلاني حتى أقدر أدفع أجرة السكن.
+Fine-Tuned:   كتابة الروايات كانت شغفي الرئيسي ودلوقتي بكتب محتوى إعلاني عشان أقدر أدفع الإيجار.
+Reference:    كتابة الروايات كانت شغفي الأساسي، ودلوقتي بكتب محتوى إعلاني عشان أقدر أدفع الإيجار.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I spent the whole day reading the handover files to understand the nature of the projects I will be responsible for.
+Baseline:     كنت أقرأ ملفات الانتقال طوال اليوم لفهم طبيعة المشاريع اللي سأكون مسؤول عنها.
+Fine-Tuned:   قعدت اليوم كله أقرأ ملفات التسليم عشان أفهم طبيعة المشاريع اللي هتحمل مسؤوليتها.
+Reference:    قعدت طول اليوم أقرأ في ملفات التسليم والتسلم عشان أفهم طبيعة المشاريع اللي هبقى مسؤول عنها.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Most juice shops in summer rely on cold sugarcane juice to cool people down in the heat.
+Baseline:     الكثير من مصانع العصير في الصيف تعتمد على عصير السكر النباتي البارد لتبريد الناس في الحرارة.
+Fine-Tuned:   أغلب محلات العصير في الصيف بتعتمد على عصير القصب الساقع لتبريد الناس في الحر.
+Reference:    أغلب محلات العصير في الصيف بتعتمد على قصب السكر الساقع عشان يرطب على الناس في الحر.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I stopped liking to ask for money from home at all since I started working as a student.
+Baseline:     أوقفتُ أحبّ الطلب من البيت من أي وقت كان بعد أن بدأت العمل كطالب.
+Fine-Tuned:   أنا بطلت أحب أطلب فلوس من البيت خالص من أول ما بقيت شغال طالب.
+Reference:    مبقتش أحب أطلب فلوس من البيت خالص من ساعة ما بدأت أشتغل وأنا طالب.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I was afraid of getting confused during the Umrah rituals, but the guides and signs there made everything easy.
+Baseline:     كنت أخاف من التعرض للإرباك أثناء رحلات العمرة، لكن المُرشدين والعلامات هناك جعلوا كل شيء سهلًا.
+Fine-Tuned:   كنت خايف أتوه في طقوس العمرة بس المرشدين والعلامات هناك سهلوا عليا كل حاجة.
+Reference:    كنت خايف أتلخبط في مناسك العمرة، بس المطوفين واللوحات الإرشادية هناك مسهلة كل حاجة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Monks in the Syrian Monastery preserve ancient historical manuscripts inside the monastery's historic library.
+Baseline:     الراهبين في الدير السوري يحفظون مخطوطات تاريخية قديمة داخل مكتبة الدير التاريخية.
+Fine-Tuned:   الراهبات في الدير السوري بيحافظوا على مخطوطات تاريخية قديمة جوه مكتبة الدير الأثرية.
+Reference:    الرهبان في دير السريان بيحافظوا على المخطوطات الأثرية القديمة جوه مكتبة الدير التاريخية.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: This issue makes me think of all the opportunities we miss in our lives.
+Baseline:     هذا الموضوع يدفعني للتفكير في كل الفرص اللي نفوتها في حياتنا.
+Fine-Tuned:   الموضوع ده بيخليني أفكر في كل الفرص اللي بنفوتها في حياتنا.
+Reference:    الموضوع ده بيخليني أفكر في كل الفرص اللي بنفوتها في حياتنا.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original EN: Our family's molokhiya has a distinct and special taste that no one else can ever make exactly like us.
+Baseline:     مكروحة العائلة لها طعم مميز وخاص لا يمكن لأحد أن يصنعها مثلنا.
+Fine-Tuned:   الملوخية بتاعت عيلتنا ليها طعم مميز ومختلف ومحدش يقدر يعمل زيهم بالظبط أبداً.
+Reference:    ملوخية بيتنا ليها طعم مميز وخاص محدش بيعرف يعمله زينا بالظبط أبداً.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I don't know why channels drown us in ads this way; they should respect the viewer and their free time.
+Baseline:     لا أعرف سبب تغطية القنوات بإعلانات هكذا، يجب أن يحترموا المشاهد ووقتهم الحر.
+Fine-Tuned:   مش عارف ليه القنوات بتغرقنا في الإعلانات بالشكل ده، المفروض يحترموا المشاهد ووقته الفراغي.
+Reference:    مش عارف ليه القنوات بتغرقنا إعلانات بالطريقة دي، مفروض يحترموا المشاهد ووقت فراغه.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The trip to the North Coast with my work colleagues this year changed my opinion of them and brought us closer together.
+Baseline:     رحلةي مع زملائي في العمل على الساحل الشمالي هذا العام تغير رأيي عنهم وقربنا من بعضنا.
+Fine-Tuned:   الرحلة لساحل الشمال مع زمايلي في الشغل السنادي غيرت نظرتي ليهم وقربتنا من بعض.
+Reference:    سفرية الساحل مع صحاب الشغل السنة دي غيرت فكرتي عنهم وخلتنا قريبين من بعض أكتر.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: We sent an official email to the specialized department and you will be contacted within twenty-four hours to settle the matter.
+Baseline:     أرسلنا بريدًا رسميًا للقسم المتخصص، وسوف تتصل بنا خلال 24 ساعة لحل المشكلة.
+Fine-Tuned:   بعتنا إيميل رسمي للمصلحة المتخصصة وهاتتصلوا بنا خلال أربع وعشرين ساعة لحل الموضوع.
+Reference:    إحنا بعتنا إيميل رسمي للقسم المختص وهيتم التواصل معاك خلال أربع وعشرين ساعة لتسوية الموضوع.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: One needs to buy new formal clothes for the prestige of the position and the meetings I will attend with upper management.
+Baseline:     يجب شراء ملابس رسمية جديدة للإحترام من الموقف والاجتماعات اللي سأحضرها مع الإدارة العليا.
+Fine-Tuned:   الواحد بيحتاج يشتري لبس رسمي جديد عشان هيبة المنصب والاجتماعات اللي هحضرها مع الإدارة العليا.
+Reference:    الواحد محتاج يشتري لبس رسمي جديد عشان هيبة المنصب والاجتماعات اللي هحضرها مع الإدارة العليا.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: A quick coffee invitation with a former colleague can open doors to a much better opportunity.
+Baseline:     دعوة سريعة لشاي مع زميل قديم يمكن أن تفتح أبوابا لفرصة أفضل.
+Fine-Tuned:   عزومة قهوة سريعة مع زميل قديم ممكن تفتح أبواب لفرصة أحسن بكتير.
+Reference:    عزومة قهوة سريعة مع زميل قديم في الشغل ممكن تفتح لك سكة لفرصة تانية أحسن بكتير.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I was worried about the paint, but the place turned out to be decent.
+Baseline:     كنت متوتر من الطلاء، لكن المكان بات بسيط.
+Fine-Tuned:   أنا كنت قلقان من الدهانات، بس المكان طلع محترم.
+Reference:    أنا كنت قلقان على الدهان، بس المكان طلع محترم.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: My mom thinks this wedding hall isn't suitable, but I think it's fine.
+Baseline:     أمي تظن هذا مبنى الزواج غير مناسب، لكنّي أعتقد أنه مقبول.
+Fine-Tuned:   أمي فاكرة إن قاعة الفرح دي مش مناسبة، وأنا شايفها تمام.
+Reference:    أمي شايفة إن صالة الفرح دي مش مناسبة، وأنا شايفها كويسة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The Tanoura and the folklore shows they present please foreign tourists a lot, and they interact with them enthusiastically.
+Baseline:     العروض والأساطير اللي يقدموها ترضي الزوار الأجانب بشكل كبير، وينتقلوا معهم بحماس.
+Fine-Tuned:   التنورة والعروض الشعبية اللي بيقدموها بتعجب السياح الأجانب جداً وبيتفاعلوا معاهم بحماس.
+Reference:    التنورة والفقرات الشعبية اللي بيقدموها بتعجب السياح الأجانب جداً وبيتفاعلوا معاها بحماس.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: This decision will change my entire life, I must be very confident in it.
+Baseline:     هذا القرار سيعيّش حياتي بأكملها، يجب أن أكون متأكد من هذا القرار.
+Fine-Tuned:   القرار ده هيغير حياتي كلها، لازم أكون واثق فيه أوي.
+Reference:    القرار ده هيغير حياتي كلها، لازم أكون متأكدة منه.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The PC build needs new cables so the cable management inside the case is clean and airflow improves.
+Baseline:     الحالة تحتاج إلى كابلات جديدة حتى يكون ترتيب الكابلات داخل الحالة نظيف وتحسن التدفق الهوائي.
+Fine-Tuned:   البنك البايتش محتاج كابلات جديدة عشان تظبيط الكابلات جوه الكيس يكون نضيف والتهوية تتحسن.
+Reference:    تجميعة الـ PC محتاجة كابلات جديدة عشان تنظيم السلوك جوة الكيسة يكون نضيف والتهوية تتحسن.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Excuse me, what time do the medical clinics inside the traffic unit open for the license exam?
+Baseline:     أنا أقدر أطلب منك، أي وقت تفتح فيه العيادات الطبية داخل وحدة المرور للامتحان؟
+Fine-Tuned:   لو سمحت، المواعيد بتاعت العيادات الطبية جوه وحدة المرور بتفتح إمتى لامتحان الرخصة؟
+Reference:    لو سمحت، هي العيادات الطبية جوة وحدة المرور بتفتح الساعة كام عشان كشف الرخص؟
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Thank God she started to understand a little; that saved me from a big headache.
+Baseline:     الله يشوفها بدأت تفهم قليلاً، وانقذني من صداع كبير.
+Fine-Tuned:   الحمد لله إنها بدأت تفهم شوية، دي أنقذتني من صداع كبير.
+Reference:    الحمد لله إنها بدأت تفهم شوية، دي أنقذتني من صداع كبير.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original EN: Quick intervention is very important, especially when the animal is in a critical condition.
+Baseline:     التدخل السريع مهم جدًا، خاصة عندما يكون الحيوان في حالة طوارئ.
+Fine-Tuned:   التدخل السريع مهم جداً خصوصاً لما يكون الحيوان في حالة حرجة.
+Reference:    سرعة التدخل مهمة جداً خصوصاً لما يكون الحيوان في حالة حرجة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Studying termination cases teaches us a lot about effective communication during crises.
+Baseline:     الدراسة تعلمنا الكثير عن الاتصال الفعّال أثناء الأزمات.
+Fine-Tuned:   دراسة قضايا الفصل بتعلمنا كتير عن التواصل الفعال في الأزمات.
+Reference:    دراسة حالات الفصل بتعلمنا كتير عن التواصل الفعال في الأزمات.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The slides must be clear and appealing without too much text, so no one gets bored.
+Baseline:     يجب أن تكون الشرائح واضحة ومُلهمة بدون الكثير من النص، حتى لا يُملّ أحد.
+Fine-Tuned:   السلايدز لازم تكون واضحة وجذابة من غير كتير كلام عشان محدش يمل.
+Reference:    السلايدات لازم تكون واضحة وجذابة ومفيهاش كلام كتير عشان محدش يزهق.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Some organizations focus on training and empowering youth and women in local communities.
+Baseline:     تُركز بعض المنظمات على تدريب الشباب والنساء في المجتمعات المحلية.
+Fine-Tuned:   في منظمات بتركز على تدريب وتمكين الشباب والسيدات في المجتمعات المحلية.
+Reference:    في جمعيات بتركز على تدريب وتمكين الشباب والسيدات في المجتمعات المحلية.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Writing down feelings and old memories in a notebook eases the heaviness in the chest.
+Baseline:     الكتابة على مشاعر وذكريات قديمة في مذكرة تخفف من الشعور بالتعب في الصدر.
+Fine-Tuned:   كتابة المشاعر والذكريات القديمة في نوتة بيخفف من ثقل الصدر.
+Reference:    كتابة المشاعر والذكريات القديمة في كشكول بتخفف التقل اللي في الصدر.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The smell of ink from a fresh newspaper reminds me of a bygone era when we used to wait for the street vendor downstairs.
+Baseline:     رائحة الورق من صحيفة جديدة تذكرني بزمن ما كنا ننتظر المُباع في الشارع من تحت.
+Fine-Tuned:   ريحة الحبر من الجرنزة الطازة بتفكرني بزمن زمان لما كنا بنستنى البياع اللي في الشارع تحت.
+Reference:    ريحة حبر الجرنان الجديد بتفكرني بزمن فات لما كنا بنستنى بياع السرحة تحت البيت.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Infant colic and bloating decrease when you burp the baby midway through the feed and also at the end.
+Baseline:     البطن والغثيان عند الرضاعة يقل عند رفع الطفل من منتصف الرضاعة وعند النهاية.
+Fine-Tuned:   مغص الرضع والانتفاخات بتقل لما تهوي البيبي في نص الرضعة وكمان في الآخر.
+Reference:    مغص الرضيع والانتفاخات بتقل لما تكرعي البيبي نص الرضعة وفي أخرها برضه.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The idea of leaving a good impact on just one person's life gives you an unparalleled feeling.
+Baseline:     فكرة تأثير جيد على حياة شخص واحد تُعطيك شعوراً لا مثيل له.
+Fine-Tuned:   فكرة إنك تسيب أثر كويس في حياة شخص واحد بس بتديك إحساس ملوش مثيل.
+Reference:    فكرة إنك تسيب أثر طيب في حياة شخص واحد بتديك شعور ملوش مثيل.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I heard that poor quality extension cords can cause problems and fires if overloaded.
+Baseline:     أنا سمعت أن الألواح المُمَدَّة من الجودة الخبيثة تسبب مشاكل وحروق إذا تم تحميلها.
+Fine-Tuned:   سمعت إن الكهربا الرديئة ممكن تسبب مشاكل وحروق لو اتقفلت عليها.
+Reference:    سمعت إن الوصلات الرديئة ممكن تعمل مشاكل وحرايق لو متحملتش.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The drawback is the lack of stability in one place, which can be mentally exhausting or make some people anxious.
+Baseline:     النقطة السلبية هي عدم الاستقرار في مكان ما، اللي يسبب التعب العقلي أو يسبب القلق لبعض الناس.
+Fine-Tuned:   العيوب إن عدم الاستقرار في مكان واحد ممكن يكون مرهق نفسياً أو يخلي بعض الناس قلقانة.
+Reference:    العيب إن مفيش استقرار في مكان واحد وده ممكن يتعب بعض الناس نفسياً أو يخليهم قلقانين.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I genuinely regret coming to this dinner party, I would have been comfortable at home now.
+Baseline:     أنا أشعر بالأسف الحقيقية أنني حضرت هذا العشاء، كنت سأكون مرتاح في بيتي الآن.
+Fine-Tuned:   بجد ندمان إني جيت عزومة السهرة دي، كنت هبقى مرتاح في بيتي دلوقتي.
+Reference:    أنا بجد ندمان إني جيت العزومة دي، كان زماني دلوقتي قاعد في البيت مرتاح.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Young people nowadays don't have the patience to listen to long musical intros and prefer the fast tempo of pop.
+Baseline:     الشباب اليوم لا يملكون الصبر على الاستماع لموسيقى طويلة وينتفضون على السرعة السريعة في البوب.
+Fine-Tuned:   الشباب دلوقتي مالهمش صبر يسمعوا المقدمات الموسيقية الطويلة وبيفضلوا الإيقاع السريع للبوب.
+Reference:    الشباب دلوقتي مبقاش عندها طول بال تسمع مقدمات موسيقية طويلة وبقوا بيفضلوا ريتم البوب السريع.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The streets are very quiet in the morning on the first day of Eid al-Fitr.
+Baseline:     الشوارع هاذي صاخبة في الصباح في اليوم الأول من عيد الفطر.
+Fine-Tuned:   الشوارع بتكون هادية جداً في الصباح أول يوم عيد الفطر.
+Reference:    الشوارع بتبقى هادية جداً الصبح في أول يوم العيد الصغير.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I felt terrified when I saw the viewer count suddenly jump to a thousand.
+Baseline:     أنا مهتم بالكامل لما رأيت عدد المشاهدين يرتفع فجأة إلى ألف.
+Fine-Tuned:   أنا حسيت بترعب لما شفت عدد المشاهدات طالع ألف فجأة.
+Reference:    حسيت برعب لما لقيت العدد بيزيد فجأة ودخلنا في ألف مشاهد.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If you are going to buy a large quantity for the house, you must check the expiration date and the correct storage method.
+Baseline:     إذا كنت تشتري كمية كبيرة للمنزل، فعليك التأكد من تاريخ الانتهاء وطريقة التخزين الصحيحة.
+Fine-Tuned:   لو هتشتري كمية كبيرة للبيت، لازم تتأكد من تاريخ الصلاحية وطريقة التخزين الصحيحة.
+Reference:    لو هتشري كمية كبيرة للبيت لازم تتأكد من تاريخ الصلاحية وطريقة الحفظ الصح.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I turned on the noise cancellation feature in the software so the street traffic noise wouldn't get picked up by the mic.
+Baseline:     أنا فتحت ميزة إلغاء الضوضاء في البرنامج حتى لا يُستقبل ضجيج الطرق من الميكروفون.
+Fine-Tuned:   شغلت خاصية إلغاء الضوضاء في البرنامج عشان دوشة زحمة الشارع متتسجلش في المايك.
+Reference:    شغلت خاصية عزل الصوت في البرنامج عشان دوشة العربيات اللي في الشارع متطلعش في المايك.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I'm stuck choosing between the generator's noise and its maintenance problems.
+Baseline:     أنا متشتت بين الضجيج اللي ينتجه المولد ومشاكل الصيانة.
+Fine-Tuned:   أنا معلق بين صوت المولد ومشاكل صيانته.
+Reference:    أنا بضيع بين صوت المولد ومشاكل الصيانة بتاعته.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I asked about her experience with cleaning, ironing, and organizing the house.
+Baseline:     سأحكي عن تجربتها في تنظيف المنزل، وغسله، وترتيبه.
+Fine-Tuned:   سألت عن خبرتها في تنظيف وكي وترتيب البيت.
+Reference:    أنا سألت على خبرتها في التنضيف والكي وترتيب البيت.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I did a factory reset on the device but I need to type the service username and password again.
+Baseline:     أعدت تثبيت الجهاز ولكن أحتاج إلى إدخال اسم المستخدم ورقم السرّ مرة أخرى.
+Fine-Tuned:   عملت ريست فاكتوري للجهاز بس محتاج أكتب اسم المستخدم وبااسورد الخدمة تاني.
+Reference:    عملت إعادة ضبط مصنع للجهاز بس محتاج أكتب اليوزر نيم والباسورد بتوع الخدمة تاني.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The producers who worked with El Hadaba this time did an amazing job with the electronic music.
+Baseline:     المنتجين اللي عملوا مع الهادبّا دا ماتواشوا في الموسيقى الإلكترونية.
+Fine-Tuned:   المؤلفين اللي اشتغلوا مع الحدبة المرة دي عملوا شغل تحفة في الموسيقى الإلكترونية.
+Reference:    الموزعين اللي اشتغلوا مع الهضبة المرة دي عملوا شغل عالي في المزيكا الإليكترونيك.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Just tell me when you're free so I can stop by any time.
+Baseline:     أنا بسأقولك لما تكون مجانين حتى أقدر أزورك أي وقت.
+Fine-Tuned:   قولي بس إمتى تكون فاضي عشان أقدر أزورك في أي وقت.
+Reference:    قولي بس إمتى تكون فاضي عشان أعدي عليك في أي وقت.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Quad biking safari in the Dahab desert at sunset gives you a sense of adventure amidst the colorful mountains.
+Baseline:     السافار في ركوب الـ Quad في صحارى دهاب عند غروب الشمس يعطيك شعورا بالغوص بين الجبال الملونة.
+Fine-Tuned:   السفاري بالبيتش باجي في صحراء دهب وقت الغروب بيديك إحساس المغامرة وسط الجبال الملونة.
+Reference:    سفاري البيتش باجي في صحراء دهب وقت الغروب بتديك إحساس بالمغامرة وسط الجبال الملونة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Clothes don't dry properly, and you always feel like they're damp.
+Baseline:     الملابس ما تجف بشكل صحيح، وتحسّ بس أنّها مبللة دائمًا.
+Fine-Tuned:   الهدوم مش بتنشف كويس ودايماً حاسس إنها مبلولة.
+Reference:    الهدوم مبتنشفش كويس وبتحس إنها مبلولة طول الوقت.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I really loved that they cast new faces instead of the stars who are overused in every work.
+Baseline:     أحبّت حقًا أنهم استخدموا وجهين جدد بدل من النجوم اللي يُستَخدموا في كل عمل.
+Fine-Tuned:   حبيت جداً إنهم رشوا وشوش جديدة بدل النجوم اللي مكملين في كل شغل.
+Reference:    حبيت جداً إنهم اختاروا وجوه جديدة بدل النجوم المستهلكين في كل الأعمال.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Honestly, I felt like he was taking advantage of me because I don't know much about cars.
+Baseline:     بصراحة، شعرت أنه كان يستفيد مني لأنني ما أعرفش كلام عن السيارات.
+Fine-Tuned:   بصراحة، حسيت إنه بيستغلني عشان أنا مش فاهم كتير في العربيات.
+Reference:    بصراحة، حسيت إنه بيستغلني عشان أنا مش فاهم في العربيات.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: In the workshop, the basic tools for preparing clay are gloves, water, and the clay spreader.
+Baseline:     في المعرض، الأدوات الأساسية اللي تستخدمها لتجهيز الطين هي القفازات، الماء، والطين المُسَمَّى.
+Fine-Tuned:   في الورشة، أدوات التحضير الأساسية للطين هي الجوازات والمية ومقشر الطين.
+Reference:    في الورشة، الأدوات الأساسية لتحضير الطين هي الكفوف والمياه ومفردة الطين.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I booked a football match with the guys on Friday to release the stress we lived before this difficult math exam.
+Baseline:     أنا حجزت مباراة كرة قدم مع الزملاء يوم الجمعة للإفراج عن التوتر اللي عشنا قبل امتحان الرياضيات الصعب.
+Fine-Tuned:   حجزت ماتش كورة مع الشلة يوم الجمعة عشان نفرغ التوتر اللي عشناه قبل امتحان الرياضة الصعب ده.
+Reference:    حجزت ماتش كورة مع الشلة يوم الجمعة عشان نطلع كبت الضغط اللي عشناه قبل امتحان الرياضة الصعبة دي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Connecting the new TV to the internet and downloading apps was easier than I imagined.
+Baseline:     اتصلت الـTV الجديد بالإنترنت وتنزيل التطبيقات كان أسهل من ما تخيّلته.
+Fine-Tuned:   توصيل الشاشة الجديدة بالإنترنت وتحميل التطبيقات كان أسهل مما كنت متخيل.
+Reference:    توصيل الشاشة الجديدة بالإنترنت وتنزيل التطبيقات كان أسهل مما تخيلت.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: High-quality videos are the main reason the phone fills up quickly.
+Baseline:     الفيديوهات عالية الجودة هي السبب الرئيسي اللي يملأ الهاتف سريعًا.
+Fine-Tuned:   الفيديوهات عالية الجودة هي السبب الرئيسي في تعبان الموبايل بسرعة.
+Reference:    فيديوهات بجودة عالية هي السبب الأساسي في إن الموبايل يتملي بسرعة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Honestly, it's a painful loss, we were expecting a much better performance than what we saw.
+Baseline:     بصراحة، هو خسارة صعبة، كنا نتوقع أداء أحسن من ما رأيناه.
+Fine-Tuned:   بصراحة، خسارة مؤلمة، كنا متوقعين أداء أحسن بكتير من اللي شفناه.
+Reference:    خسارة موجعة بصراحة، كنا متوقعين أداء أفضل بكتير من اللي شفناه ده.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Renewing your ID early ensures that nothing will suddenly hold you up.
+Baseline:     الاستماع لبطاقة الهوية مبكر يضمن أن لا شيء يوقفك فجأة.
+Fine-Tuned:   تجديد البطاقة بدري بيضمن إن مفيش حاجة هتقفك فجأة.
+Reference:    تجديد البطاقة مبكراً بيضمنلك إنك مفيش حاجة هتعطلك فجأة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I tried Kahk made with ghee from a small bakery in our neighborhood and it tasted amazing and was cheap.
+Baseline:     جربت كاهك مصنوع من جهيه من مخبز صغير في الحي وذو طعم راقي وسعر منخفض.
+Fine-Tuned:   جربت كحك معمول بسمنة من مخبز صغير في منطقتنا وكان طعمه تحفة ورخيص
+Reference:    جربت كحك بالسمنة البلدي من مخبز صغير في منطقتنا وطلع طعمه خطير ورخيص.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The new smart machines have made exchanging money easier without bank queues.
+Baseline:     الآلات الذكية الجديدة جعلت تبادل المال أسهل بدون طوابير البنوك.
+Fine-Tuned:   الماكينات الذكية الجديدة سهلت تبديل الفلوس من غير طوابير البنك.
+Reference:    الماكينات الذكية الجديدة بقت تسهل تغيير الفلوس من غير طوابير البنك.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: This market is always very crowded and loud, but that's part of its charm that attracts people.
+Baseline:     هذا السوق دائمًا مزدحم وشديد الضجيج، لكن هذا جزء من جماله اللي يجذب الناس.
+Fine-Tuned:   السوق ده دايماً زحمة جداً وصوته عالي بس ده جزء من سحره اللي بيجذب الناس.
+Reference:    السوق ده دايماً زحمة جداً وصوته عالي، بس ده جزء من سحره اللي بيشد الناس.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Companies started sending me emails to advertise their products in my clips.
+Baseline:     بدأت الشركات ترسل لي رسائل بريدية للإعلان عن منتجاتهم في ملصقاتي.
+Fine-Tuned:   الشركات بقت بتبعت لي إيميلات عشان يعلنوا عن منتجاتهم في كليبياتي.
+Reference:    الشركات بدأت تبعتلي إيميلات عشان أعملهم إعلانات لمنتجاتهم في المقاطع بتاعتي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I received a job offer, but the basic salary is low compared to the commissions and annual bonuses they listed.
+Baseline:     لقد تلقى عرض عمل، لكن الراتب الأساسي منخفض مقارنة بالعمولات والحوافز السنوية اللي ذكروها.
+Fine-Tuned:   وصلني عرض شغل بس المرتب الأساسي قليل مقارنة بالعمولات والمكافآت السنوية اللي وراهم.
+Reference:    اتعرض عليا عرض وظيفي بس المرتب الأساسي قليل مقارنة بالعمولات والمكافآت السنوية اللي كاتبينها.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I decided to set aside a portion of the money for emergencies as soon as I get it in my hand.
+Baseline:     قررت أن أخصص جزء من المال للطوارئ فما دخلت يديه.
+Fine-Tuned:   قررت أخلي جزء من الفلوس في طوارئ أول ما أقبضها في إيدي.
+Reference:    قررت أشيل جزء من الفلوس على جنب للطوارئ أول ما أمسكها في إيدي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I break down big tasks into smaller, easier-to-execute steps so I don't get frustrated right at the beginning.
+Baseline:     أقسم المهام الكبيرة إلى خطوات أصغر وأسهل للتنفيذ حتى لا أكون مُحبط من البداية.
+Fine-Tuned:   أنا بقسم المهام الكبيرة لخطوات أصغر وأسهل في التنفيذ عشان ميكرهش في أولها.
+Reference:    بقسم المهام الكبيرة لخطوات صغيرة أسهل في التنفيذ عشان محبطش من أول الطريق.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If you change your travel date 48 hours in advance, the station deducts a very small percentage as a ticket modification fee.
+Baseline:     إذا تغيرت موعد رحلتك قبل 48 ساعة، يُسترَحَل على التذكرة نسبة صغيرة كرسوم تعديل.
+Fine-Tuned:   لو غيرت ميعاد سفرك قبلها بـ ٤٨ ساعة المحطة بتخصم نسبة صغيرة جداً كـ رسوم تعديل تذكرة.
+Reference:    لو غيرت ميعاد السفر قبلها بـ 48 ساعة، المحطة بتخصم نسبة بسيطة جداً كرسوم تعديل على التذكرة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I want to know the latest smartphone prices at El Serag Mall right now.
+Baseline:     أنا أريد أن أعرف السعر الحالي للهاتف الذكي في مول سيراج.
+Fine-Tuned:   عايز أعرف أحدث أسعار الموبايلات في السراج مول دلوقتي.
+Reference:    أنا عايز أعرف آخر أسعار الموبايلات في السراج مول دلوقتي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: When someone close to you is going through a mental crisis, the most important thing is to listen and support them.
+Baseline:     عندما يمر شخص معاك بحالة نفسية، أهم شيء هو الاستماع له ودعمه.
+Fine-Tuned:   لما حد قريب منك يمر بأزمة نفسية، أهم حاجة إنك تسمعه وتدعمه.
+Reference:    لما حد قريب منك بيمر بأزمة نفسية، أهم حاجة إنك تسمعه وتدعمه.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I'm thinking about a gas heater to save on the electricity bill, which comes expensive.
+Baseline:     أنا أفكر في مُحرّر غاز لإنقاذ على فاتورة الكهرباء، اللي تقدر تكالها.
+Fine-Tuned:   بفكر في دفاية غاز عشان أوفر في فاتورة الكهربا اللي بتبقى غالية.
+Reference:    بفكر في السخان الغاز عشان أوفر في فاتورة الكهربا اللي بتيجي غالية.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If you step on your hair, the beauty of your hair will be taken from you.
+Baseline:     إذا تأثرت شعرك، فسيختفي جمال شعرك.
+Fine-Tuned:   لو دوست على شعرك، جمال شعرك هيتاخد منك.
+Reference:    لو دوستي على شعرك، جمال شعرك هيتاخد منك.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: All these problems because companies are trying to do everything by themselves.
+Baseline:     كل هذه المشاكل لأن الشركات تحاول أن تفعل كل شيء من وحدة.
+Fine-Tuned:   كل دي مشاكل عشان الشركات بتحاول تعمل كل حاجة لوحدها.
+Reference:    كل دي مشاكل عشان الشركات بقت بتحاول تعمل كل حاجة لوحدها.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Taste this qatayef; it has local double cream and natural white honey, it's incredibly delicious.
+Baseline:     تذوق هذا القطيف، يحتوي على كريمة محلية مزدوجة وعسل أبيض طبيعي، هو ممتاز جدًا.
+Fine-Tuned:   جرب القطايف دي، فيها قشطة بلدي وعسل أبيض طبيعي، طعمها يجنن.
+Reference:    دوق القطايف دي، عليها قشطة بلدي وعسل أبيض طبيعي طعمها خطير.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I am afraid her family's financial demands will be beyond my capacity and we will fail to agree from the start.
+Baseline:     أنا مخاوف أن طلبات العائلة المالية ستكون خارج قدرتي وسنفشل في التوصل إلى اتفاق من البداية.
+Fine-Tuned:   خايف مطالب عائلتها المادية تكون فوق طاقتي ونفشل في الاتفاق من البداية.
+Reference:    خايف متطلبات أهلها المادية تكون فوق طاقتي ونفشل في الاتفاق من البداية.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The family subscription saves a lot of money, and we can open multiple screens at the same time without issues.
+Baseline:     الاشتراك العائلي يوفر مالا كبير، ونقدر نفتح شاشات متعددة في نفس الوقت بدون مشاكل.
+Fine-Tuned:   الاشتراك العائلي بيوفر فلوس كتير وبنقدر نفتح كذا شاشة في نفس الوقت من غير مشاكل.
+Reference:    اشتراك العيلة بيوفر كتير وبنقدر نفتح كذا شاشة في نفس الوقت بدون مشاكل.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Serving plain Arabic coffee in some southern villages is a signal to start discussing customs and important matters.
+Baseline:     السيرة على القهوة العربية البسيطة في بعض القرى الجنوبيّة علامة على البدء في مناقشة المواقف والمسائل المهمة.
+Fine-Tuned:   تقديم القهوة العربية السادة في بعض القرى الجنوبية بيبقى إشارة لبدء مناقشة العادات والأمور المهمة.
+Reference:    تقديم القهوة السادة في بعض قرى الجنوب بيبقى إشارة لبداية الكلام في الأصول والمواضيع المهمة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I was late for my interview appointment because of the mix-up that happened to me with morning transportation.
+Baseline:     أنا متأخر على موعد مقابلتي بسبب الخطأ اللي حدث لي مع وسيلة النقل الصباحية.
+Fine-Tuned:   تأخرت عن ميعاد المقابلة الشخصية بسبب اللخبطة اللي حصلت معايا في المواصلات الصباحية.
+Reference:    اتأخرت على ميعاد الإنترفيو بسبب اللخبطة اللي حصلتلي في مواصلات الصبح.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Should I wear this dress or will it look bad when it gets sweaty? I'm confused.
+Baseline:     أنا متشتت، هل ألبس هذا اللوحة أم يبان بشكل سيء لما يجف؟
+Fine-Tuned:   هل ألبس الفستان ده ولا هيبقى شكله وحش وهو مبلول؟ أنا محتار.
+Reference:    ألبس الفستان ده ولا شكله هيبقى وحش لما يعرق؟ محتارة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: As soon as I wake up, I must grab my phone as if I'm afraid of missing out on something.
+Baseline:     بما أنني اتمنى أن أستيقظ، أحتاج أن أمسك هاتفى كأنى أخشى أن أفوت شيئًا ما.
+Fine-Tuned:   أول ما أصحى لازم أمسك الموبايل كأني خايف أفوّت حاجة.
+Reference:    أول ما بصحى من النوم لازم أمسك الموبايل كأني خايف يفوتني حاجة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I really don't want to be talking about these topics with anyone.
+Baseline:     أنا ما أخاف أتكلم عن الموضوعات دي مع أي شخص.
+Fine-Tuned:   أنا بجد مش عايز أبقى بتكلم في المواضيع دي مع أي حد.
+Reference:    أنا بجد مش عايز أبقى بتكلم في المواضيع دي مع أي حد.
+Change: baseline=DIFF  vs ref | fine-tuned=MATCH vs ref | output changed: YES
+------------------
+Original EN: I carried the boxes of sweets and fruits with my dad while we were going up to grandma's house after the prayer.
+Baseline:     بrought صناديق الحلويات والفاكهة مع أبي وقتنا نروح لبيت الجدّة بعد الصلاة.
+Fine-Tuned:   شيلت علب الحلويات والفاكهة مع بابا وإحنا طالعين لبيت تيتا بعد الصلاة.
+Reference:    شيلت مع بابا علب الحلاوة والفاكهة وإحنا طالعين لبيت تيتة بعد الصلاة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I am afraid of infection and thinking of backing out, even though they sterilized all the tools in front of me.
+Baseline:     أنا مخاوف من العدوى وتفكير بالانسحاب، حتى لو طبّقوا كل الأدوات أمامي.
+Fine-Tuned:   خايف من العدوى وفكر أتراجع مع إنهم عقموا كل الأدوات قدامي.
+Reference:    خايفة من العدوى وبفكر أرجع في كلامي رغم إنهم معقمين كل الأدوات قدامي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I appreciate that you are still upset, and I am ready to wait for you until you are ready to talk and clear your mind toward me.
+Baseline:     أقدر أنك ما تهدأ، وأنا مستعد للانتظار حتى تقدر تتكلم وتنقّي عقلك مني.
+Fine-Tuned:   مقدر إنك لسه زعلان، ومستعد أستنىكي لحد ما تبقى مستعد تتكلم وتريح بخاطرك ليا.
+Reference:    أنا مقدرة إنك لسه متضايق، ومستعدة أستناك لحد ما تكون جاهز نتكلم وتصفي نيتك من ناحيتي.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I save some of the garlic and coriander garlic-sauté to put on top of the rice and molokhia plate right before eating.
+Baseline:     أنا أحفظ جزءا من الفلفل الأحمر والزعتر وسأطبخه وسأضعه على الأرز والملوخية قبل الأكل.
+Fine-Tuned:   بواقي التقلية والكزبرة بحطهم على وش طبق الرز والملوخية قبل الأكل على طول.
+Reference:    بشيل شوية من تقلية التوم والكزبرة أحطهم على وش طبق الرز بالملوخية قبل الأكل مباشرة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Egyptian action and suspense movies have developed greatly thanks to hiring battle designers and modern filming equipment.
+Baseline:     أصبحت أفلام مصر المُستمدة من المواقف والتشويق تطورت بشكل كبير بسبب توظيف مهندسين المعارك والتجهيزات الحديثة للتصوير.
+Fine-Tuned:   أفلام الأكشن والتشويق المصرية اتطورت جداً بفضل تعيين مصممين معارك وتجهيزات تصوير حديثة.
+Reference:    أفلام الأكشن والإثارة المصرية اتطورت جدًا بفضل الاستعانة بمصممي معارك ومعدات تصوير حديثة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Companies that offer on-site nurseries help mothers focus and produce more.
+Baseline:     الشركات اللي تقدم مدارس على الموقع تساعد الأمهات على التركيز وتحصل على إنتاجية أكبر.
+Fine-Tuned:   الشركات اللي بتوفر حضانات على الطبيعة بتساعد الأمهات يركزوا ويجيبوا أكتر.
+Reference:    الشركات اللي بتقدم حضانات للأطفال جوه مقر العمل بتساعد الأمهات يركزوا وينتجوا أكتر.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: If the income isn't stable and guaranteed, it can be a very difficult experience and might not work out for you at all.
+Baseline:     إذا لم تكن الدخل مستقر وموثوق، فهذا قد يكون تجربة صعبة جدًا وربما لا يعمل على الإطلاق.
+Fine-Tuned:   لو الدخل مش مستقر ومضمون، ممكن يكون تجربة صعبة جداً وممكن متنفعش معاك خالص.
+Reference:    لو الدخل مش ثابت ومضمون، ممكن تبقى تجربة صعبة جداً وممكن متكملش معاك أصلاً.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Sponsored ads on Facebook have become very expensive and no longer yield the same results as before.
+Baseline:     إعلانات فيسبوك مُسَمَّاة أصبحت مُستَهلكة وليست تُعطي نفس النتائج اللي كانت تُعطيها من قبل.
+Fine-Tuned:   الإعلانات الممولة على الفيسبوك بقت مكلفة جداً ومبقتش تجيب نفس النتيجة اللي كانت زمان.
+Reference:    الإعلانات المُمولة على فيسبوك بقت غالية جدًا ومبقتش تجيب نفس النتيجة بتاعة زمان.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: When I read about the light-year distances between us and the stars, I feel how small our size is in this vast universe.
+Baseline:     عندما أقرأ عن المسافات الكيلو مترية بيننا وبين النجوم، أشعر بكم نحن صغار في هذا الكون الواسع.
+Fine-Tuned:   لما بقرأ عن مسافات السنات الضوئية بيننا وبين النجوم بحس بكمية صغر حجمنا في الكون الواسع ده.
+Reference:    لما بقرأ عن المسافات الضوئية بيننا وبين النجوم، بحس بمدى صغر حجمنا في الكون الواسع ده.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: Crossing off completed tasks from the agenda gives me a great sense of accomplishment and encourages me to activey finish the rest of the day.
+Baseline:     الإطلاع على المهام المكتملة من الجدول يعطي لي شعورًا كبيرًا بالإنجاز ويحفزني على إكمال باقي اليوم.
+Fine-Tuned:   التماسك للإنجازات من الأجندة بيديني إحساس كبير بالإنجاز وبيشجعني على إنجاز باقي اليوم بنشاط.
+Reference:    شطب المهام اللي خلصت من الأجندة بيديني إحساس رهيب بالإنجاز وبيشجعني أكمل باقي اليوم بنشاط.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The inheritance of titles in families makes the grandson carry the nickname of his deceased uncle as a form of honor and loyalty.
+Baseline:     ورثة الاسم في الأسرة يُعطي الجد اسم جدده الميت كشكل من أشكال الاحترام والولاء.
+Fine-Tuned:   توارث الألقاب في العائلات بيخلي الابن الصغير يحمل اسم ابن عمه الراحل كنوع من التكريم والوفاء.
+Reference:    توارث الألقاب في العائلات بيخلي الحفيد يشيل لقب عمه المتوفي كنوع من التكريم والوفاء.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I followed the trending fight from afar because I know debating there is pointless.
+Baseline:     أنا بسّطت المعركة اللي تهتم من بعيد لأنّي أعرف أن النقاش فيها فارغ.
+Fine-Tuned:   أنا مشيت ورا الخناقة التريند من بعيد عشان عارف إن الجدال هناك ملوش لازمة.
+Reference:    تابعت خناقة التريند من بعيد لبعيد عشان عارف إن النقاش هناك ملوش لازمة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: I tried making a lemon mint cake and it turned out very refreshing and suitable for the hot weather.
+Baseline:     جربت صنع كيكة ليمون مينت وانه توصلت ممتاز وموصى للطقس الحار.
+Fine-Tuned:   جربت أعمل كيكة ليمون بالنعناع وطلعت منعشة جداً ومناسبة للجو الحار.
+Reference:    جربت أعمل كيكة الليمون والنعناع وطلعت منعشة جداً ومناسبة للحر.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The young men are forming a circle in the middle of the hall, running around each other to fast-paced Mahraganat songs.
+Baseline:     الشباب يشكلون دائرة في وسط القاعة، ويتحركون حول بعضهم البعض إلى ألحان مهريغانات سريعة.
+Fine-Tuned:   الشباب عاملين دايرة في نص القاعة وبيلفوا حوالين بعضهم على أغاني المهرجانات السريعة.
+Reference:    الشباب عاملين حلقة في وسط القاعة وبيجروا ورا بعض مع أغاني المهرجانات السريعة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
+Original EN: The type of coffee beans and their roast are the foundation of a successful cup, especially the fine grind degree.
+Baseline:     نوع فتات القهوة وطريقة تحميصها هي أساس نجاح كوب، وخاصة درجة الطحن الدقيق.
+Fine-Tuned:   نوع البن ودرجة تحميصه هما أساس الكوباية الناجحة خصوصاً درجة الطحن الناعمة.
+Reference:    نوع البن وحمسته هما الأساس في نجاح الفنجان وخصوصاً درجة الطحن الناعمة.
+Change: baseline=DIFF  vs ref | fine-tuned=DIFF  vs ref | output changed: YES
+------------------
